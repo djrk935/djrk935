@@ -1,6 +1,4 @@
-# Hi, I'm Dayan Kijege 👋
-
-Computer Science student at St. Edward's University (software development concentration) and Information Systems intern at the University Co-operative Society in Austin, TX. I build software that solves real problems, from AI coaching apps and finance dashboards to automation that runs in production.
+# Hi, I'm Dayan 👋
 
 🌐 **Portfolio:** [djrk935.github.io](https://djrk935.github.io)
 
@@ -24,20 +22,12 @@ Search and map health inspection scores for Austin restaurants, built from City 
 **🎮 [Save Swap](https://github.com/djrk935/emulator-save-swap)**  
 An Android app (Kotlin) for AYN Thor and other handhelds to find, import, and replace game saves for the GameHub and GameNative emulators.
 
-**📚 Coursework projects:** Crypto Toolkit (hand-built AES, RSA, Diffie-Hellman, A5/1), GhostWriter (Markov chain text generator in Java), Tournament Bracket System, Food Truck Fanatic (JavaScript, PHP, MySQL), Galaxy JavaQuest (Java RPG built on OOP principles)
-
-## 💼 Experience
-**Information Systems Intern, University Co-operative Society**  
-- Manage Windows and iPad endpoints with Intune and Apple Business Manager, including POS enrollment and app deployment
-- Build Power Automate flows and an Azure Function to automate retail operations
 
 ## 🌱 Currently
 - Building iOS apps in Swift
-- Studying graph algorithms and network routing
-- Open to software engineering and IT roles starting May 2027
 
-## 🌍 About Me
-I speak English, French, Lingala, Swahili, and Kinyamulenge, coach basketball, and follow soccer closely.
+
+
 
 ## 📫 Connect
 [LinkedIn](https://linkedin.com/in/dayan-kijege/) · [Email](mailto:dayanusa7@gmail.com) · [Portfolio](https://djrk935.github.io)

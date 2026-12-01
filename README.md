@@ -23,8 +23,7 @@ Search and map health inspection scores for Austin restaurants, built from City 
 An Android app (Kotlin) for AYN Thor and other handhelds to find, import, and replace game saves for the GameHub and GameNative emulators.
 
 
-## 🌱 Currently
-- Building iOS apps in Swift
+
 
 
 

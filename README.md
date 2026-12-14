@@ -1,4 +1,4 @@
-# Hi, I'm Dayan 👋
+# Hi 👋
 
 🌐 **Portfolio:** [djrk935.github.io](https://djrk935.github.io)
 

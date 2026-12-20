@@ -1,4 +1,4 @@
-<a href="https://djrk935.github.io"><img src="assets/profile/hero.svg" width="100%" alt="Dayan Kijege, Austin, Texas"></a>
+<a href="https://djrk935.github.io"><img src="assets/profile/hero.svg" width="100%" alt="Djrk93"></a>
 
 <p align="center">I build AI tools and data apps: a strength coach, a finance dashboard, civic data maps and Android utilities.</p>
 

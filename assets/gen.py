@@ -4,7 +4,7 @@ GitHub strips JS from READMEs, so all motion is CSS keyframes inside each SVG.""
 import math, random, os
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "profile")
-NAME, PLACE = "Dayan"
+NAME = "Dayan"
 W, H = 846, 220
 CW, LH = 5.16, 8.6                     # monospace cell at 8.6px
 FRAMES, PERIOD = 48, 6.0
@@ -92,7 +92,7 @@ def hero():
             '<mask id="m"><rect width="846" height="220" fill="url(#fade)"/></mask>')
     body = "".join(frame(frames[s], 440, 8, s, "f" if n == 1 else f"g g{n}", still=n > 1) for s, n in groups)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-           f'aria-labelledby="t"><title id="t">{NAME}, {PLACE}</title><defs>{defs}</defs><style>{css}</style>'
+           f'aria-labelledby="t"><title id="t">{NAME}, builder</title><defs>{defs}</defs><style>{css}</style>'
            f'<g clip-path="url(#frame)"><rect width="{W}" height="{H}" fill="#060906"/>'
            f'<g mask="url(#m)">{body}</g>{CORNERS}'
            '<text class="hud" x="34" y="36">// INTEL</text>'
@@ -101,7 +101,7 @@ def hero():
            '<text class="hud" x="812" y="36" text-anchor="end">DECRYPTING <tspan class="bl">●</tspan></text>'
            '<text class="hud" x="812" y="194" text-anchor="end">KEY 4096</text>'
            f'<g class="id"><text class="nm" x="46" y="122">{NAME.upper()}</text>'
-           f'<text class="hud" x="48" y="148" style="font-size:12px;fill:#cfc9bd">{PLACE.upper()} · BUILDER</text></g>'
+           f'<text class="hud" x="48" y="148" style="font-size:12px;fill:#cfc9bd">BUILDER</text></g>'
            '</g></svg>')
     write("hero.svg", svg)
 

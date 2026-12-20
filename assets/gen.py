@@ -4,7 +4,7 @@ GitHub strips JS from READMEs, so all motion is CSS keyframes inside each SVG.""
 import math, random, os
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "profile")
-NAME, PLACE = "Dayan Kijege", "Austin, Texas"
+NAME, PLACE = "Dayan"
 W, H = 846, 220
 CW, LH = 5.16, 8.6                     # monospace cell at 8.6px
 FRAMES, PERIOD = 48, 6.0
